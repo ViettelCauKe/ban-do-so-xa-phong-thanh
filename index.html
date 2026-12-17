@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bảng đồ số Xã Phong Thạnh Tỉnh Vĩnh Long</title>
+  <meta property="og:title" content="Bảng đồ số Xã Phong Thạnh Tỉnh Vĩnh Long" />
+  <meta property="og:description" content="Dữ liệu số hóa hành chính, chợ, chùa, khu tưởng niệm và bản đồ vệ tinh, Street View 360° xã Phong Thạnh." />
+  <meta property="og:image" content="https://placehold.co/1200x630/047857/ffffff?text=Ban+Do+So+Xa+Phong+Thanh" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <!-- Tích hợp Tailwind CSS CDN để hiển thị giao diện trực tiếp không cần biên dịch -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font chữ tiếng Việt hiện đại Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Tùy chỉnh thanh cuộn danh sách điểm mốc mượt mà */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f8fafc;
+      border-radius: 9999px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    /* Hiệu ứng xuất hiện mượt mà cho thẻ chi tiết và modal */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-slide-up {
+      animation: fadeSlideUp 0.35s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-emerald-700 selection:text-white">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="bg-white border-b border-slate-200 px-4 sm:px-6 py-4 sticky top-0 z-20 shadow-sm">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="flex items-center gap-3 justify-center md:justify-start">
+        <div class="bg-emerald-700 p-2.5 rounded-xl text-white shadow-lg shadow-emerald-200 shrink-0">
+          <!-- Icon Map -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>
+        </div>
+        <div>
+          <h1 class="font-black tracking-tight text-slate-800 uppercase leading-none text-center md:text-left text-[1.15rem] sm:text-[1.35rem] md:text-[1.5rem]">
+            BẢNG ĐỒ SỐ XÃ PHONG THẠNH TỈNH VĨNH LONG
+          </h1>
+          <p class="text-[10px] text-slate-500 font-bold uppercase tracking-[0.2em] mt-1.5 flex items-center justify-center md:justify-start gap-2">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
+            Dữ liệu Số hóa Giai đoạn 2025 - 2030
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4 justify-center">
+        <div class="bg-emerald-50 text-emerald-700 px-4 py-2 rounded-full border border-emerald-100 flex items-center gap-2 text-sm font-black shadow-sm">
+          <!-- Icon Globe -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          Hệ thống 2026
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="max-w-7xl mx-auto w-full p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-8 mt-4 flex-1">
+    
+    <!-- CỘT TRÁI: DANH SÁCH ĐIỂM MỐC & THÔNG SỐ HÀNH CHÍNH -->
+    <div class="lg:col-span-4 space-y-6">
+      
+      <!-- Card Điểm mốc quan trọng -->
+      <section class="bg-white rounded-3xl shadow-xl border border-slate-200 transition-all hover:shadow-2xl">
+        <div class="bg-slate-50 rounded-t-3xl px-6 py-4 border-b border-slate-200 flex items-center justify-between gap-2 font-black text-slate-700 uppercase text-xs tracking-wider">
+          <div class="flex items-center gap-2">
+            <svg class="text-orange-500 shrink-0" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+            <span id="location-count-label">Điểm mốc (10)</span>
+          </div>
+          <span class="text-[10px] font-bold text-slate-400">Chọn xem bản đồ</span>
+        </div>
+
+        <!-- Mục tìm kiếm địa điểm & hộp đề xuất nằm bên trên danh sách -->
+        <div id="search-box-wrapper" class="px-4 pt-3.5 pb-2.5 bg-white border-b border-slate-100 relative">
+          <div class="relative">
+            <svg class="text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input
+              id="location-search-input"
+              type="text"
+              autocomplete="off"
+              onfocus="openSearchDropdown()"
+              oninput="setSearchQuery(this.value)"
+              onkeydown="handleSearchKeydown(event)"
+              placeholder="Tìm kiếm địa điểm, chùa, chợ, khu tưởng niệm..."
+              class="w-full pl-10 pr-9 py-2.5 bg-slate-50 hover:bg-slate-100/80 focus:bg-white text-xs font-bold text-slate-800 placeholder:text-slate-400 placeholder:font-medium rounded-2xl border border-slate-200 focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100 outline-none transition-all"
+            />
+            <button
+              id="btn-clear-search"
+              type="button"
+              onclick="clearSearchQuery()"
+              class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 rounded-full transition-colors cursor-pointer"
+              title="Xóa từ khóa tìm kiếm"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+
+            <!-- Hộp đề xuất địa điểm tự động -->
+            <div
+              id="search-suggestions"
+              class="hidden absolute left-0 right-0 top-[calc(100%+6px)] z-30 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden"
+            >
+              <!-- Render bằng JavaScript -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Thanh bộ lọc phân loại -->
+        <div id="category-tabs" class="px-4 pt-2.5 pb-2 flex flex-wrap gap-1.5 border-b border-slate-100 bg-slate-50/50">
+          <!-- Render bằng JavaScript -->
+        </div>
+
+        <!-- Danh sách các điểm mốc nằm bên dưới -->
+        <div id="locations-list" class="p-4 space-y-3 max-h-[540px] overflow-y-auto custom-scrollbar rounded-b-3xl">
+          <!-- Render bằng JavaScript -->
+        </div>
+      </section>
+
+      <!-- Card Thông số Hành chính Xã mới -->
+      <section class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden relative group transition-all hover:shadow-2xl">
+        <div class="absolute top-0 right-0 p-4 opacity-5 pointer-events-none transition-transform group-hover:scale-110 text-emerald-900">
+          <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        </div>
+        <div class="bg-[#1e3a3a] px-6 py-4 flex items-center gap-2 font-black text-white uppercase text-xs tracking-wider">
+          <svg class="text-emerald-400 shrink-0" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+          Thông số Hành chính Xã Phong Thạnh
+        </div>
+        <div class="p-6 space-y-5">
+          <div class="flex items-center gap-4">
+            <div class="text-emerald-600 bg-emerald-50 w-14 h-12 rounded-xl flex items-center justify-center font-black text-sm border border-emerald-100 shadow-sm shrink-0">
+              29.4
+            </div>
+            <div>
+              <p class="text-[10px] font-black text-slate-400 uppercase tracking-tighter">Diện tích tự nhiên</p>
+              <p class="text-sm font-bold text-slate-800 uppercase">Km2</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 border-t pt-5 border-slate-100">
+            <div class="text-blue-600 bg-blue-100 w-14 h-12 rounded-xl flex items-center justify-center font-black text-sm border border-blue-100 shadow-sm shrink-0">
+              14.2k
+            </div>
+            <div>
+              <p class="text-[10px] font-black text-slate-400 uppercase tracking-tighter">Dân số (2025)</p>
+              <p class="text-sm font-bold text-slate-800 uppercase">Người dân</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CỘT PHẢI: BẢN ĐỒ VỆ TINH, CHI TIẾT ĐỊA ĐIỂM & BẢNG HÌNH ẢNH 360° -->
+    <div class="lg:col-span-8 space-y-6">
+      
+      <!-- Khung Bản đồ vệ tinh thời gian thực -->
+      <div class="bg-white rounded-[2.5rem] shadow-2xl border border-slate-200 p-3 relative overflow-hidden ring-1 ring-slate-100">
+        <div class="bg-slate-50 px-5 sm:px-6 py-4 mb-3 rounded-2xl flex items-center justify-between gap-2 border border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="p-2.5 bg-blue-600 text-white rounded-xl shadow-lg shadow-blue-100 shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <div>
+              <h3 class="font-black text-slate-800 text-xs sm:text-sm uppercase tracking-tight">Bản đồ vệ tinh thời gian thực</h3>
+              <p class="text-[10px] text-slate-400 font-bold uppercase flex items-center gap-1 mt-0.5">
+                <svg class="text-emerald-500 shrink-0" xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                Google Maps Satellite Mode
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button
+              id="btn-reset-map"
+              onclick="selectLocation(null)"
+              class="hidden items-center gap-1.5 text-[10px] font-black text-blue-600 hover:bg-blue-50 px-3 py-1.5 rounded-lg transition-colors border border-blue-100 cursor-pointer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              XEM TOÀN XÃ
+            </button>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_12px_rgba(16,185,129,0.5)]"></span>
+              <span class="text-[10px] font-black text-slate-500 uppercase tracking-widest hidden sm:inline">Vị trí trực tiếp</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Khung iframe bản đồ vệ tinh chính -->
+        <div class="relative aspect-[16/10] bg-slate-200 rounded-[2rem] overflow-hidden border border-slate-100 shadow-inner group">
+          <iframe
+            id="main-satellite-iframe"
+            src="https://maps.google.com/maps?q=Phong+Th%E1%BA%A1nh,+C%E1%BA%A7u+K%C3%A8,+V%C4%A9nh+Long&t=k&z=14&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border: 0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Maps Phong Thạnh Satellite"
+            class="opacity-95 contrast-[1.1] saturate-[1.1] hover:contrast-125 transition-all duration-700"
+          ></iframe>
+
+          <!-- Nhãn phủ khi đang ở chế độ xem toàn xã -->
+          <div id="default-map-badge" class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 z-10 bg-black/65 backdrop-blur-md px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl border border-white/20 shadow-2xl pointer-events-none">
+            <p class="text-[10px] sm:text-[11px] font-black text-white uppercase tracking-[0.15em] flex items-center gap-2">
+              <svg class="text-emerald-400 shrink-0" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>
+              Toàn cảnh xã Phong Thạnh
+            </p>
+            <p class="text-[9px] text-slate-300 font-bold mt-1 uppercase italic">Phong Thạnh - Cầu Kè - Vĩnh Long (Chế độ vệ tinh)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Khu vực Chi tiết địa điểm hoặc Thông báo hướng dẫn mặc định -->
+      <div id="location-detail-container">
+        <!-- Render bằng JavaScript -->
+      </div>
+
+      <!-- Bảng hiển thị 4 bản đồ 360° & hình ảnh thực tế từ Google Maps -->
+      <section class="bg-white rounded-[2.5rem] shadow-2xl border border-slate-200 p-5 sm:p-6 relative overflow-hidden">
+        <div class="bg-slate-50 px-5 sm:px-6 py-4 mb-5 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-slate-100">
+          <div class="flex items-center gap-3">
+            <div class="p-2.5 bg-emerald-700 text-white rounded-xl shadow-lg shadow-emerald-100 shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <div>
+              <h3 class="font-black text-slate-800 text-xs sm:text-sm uppercase tracking-tight">
+                4 Bản Đồ 360° & Hình Ảnh Thực Tế Google Maps
+              </h3>
+              <p id="media-gallery-subtitle" class="text-[10px] text-slate-500 font-bold uppercase mt-0.5">
+                4 địa điểm nổi bật tại xã Phong Thạnh (Street View 360°)
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap">
+            <button
+              id="btn-toggle-overview-media"
+              onclick="toggleOverviewMedia()"
+              class="hidden inline-flex items-center justify-center gap-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 px-3.5 py-2 rounded-xl text-[10px] font-black uppercase tracking-wider transition-all cursor-pointer"
+            >
+              Hiển thị tất cả
+            </button>
+
+            <a
+              id="link-google-maps-source"
+              href="https://www.google.com/maps/search/?api=1&query=Phong+Th%E1%BA%A1nh,+C%E1%BA%A7u+K%C3%A8,+V%C4%A9nh+Long"
+              target="_blank"
+              rel="noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-700 text-emerald-700 hover:text-white border border-emerald-200 px-4 py-2 rounded-xl text-[10px] font-black uppercase tracking-wider transition-all shadow-sm"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              Kho ảnh Google Maps gốc
+            </a>
+          </div>
+        </div>
+
+        <!-- Lưới 2 cột các khung ảnh Street View 360° & Vệ tinh -->
+        <div id="media-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Render bằng JavaScript -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ==================== MODAL LIGHTBOX XEM TOÀN MÀN HÌNH ==================== -->
+  <div id="lightbox-modal" onclick="handleBackdropClick(event)" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 md:p-8">
+    <div class="bg-white rounded-[2rem] w-full max-w-6xl overflow-hidden shadow-2xl border border-slate-700 flex flex-col animate-fade-slide-up">
+      <!-- Thanh tiêu đề Modal -->
+      <div class="bg-slate-900 text-white px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 overflow-hidden">
+          <div class="bg-emerald-600 p-2 rounded-xl shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <div class="truncate">
+            <h4 id="lightbox-title" class="text-xs sm:text-sm md:text-base font-black uppercase tracking-tight truncate">
+              Tiêu đề hình ảnh
+            </h4>
+            <p id="lightbox-subtitle" class="text-[10px] text-slate-300 font-bold uppercase truncate">
+              Nguồn dữ liệu • Tọa độ GPS
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="lightbox-counter" class="bg-white/10 px-3 py-1.5 rounded-full text-[11px] font-black">
+            1 / 4
+          </span>
+          <a
+            id="lightbox-external-link"
+            href="#"
+            target="_blank"
+            rel="noreferrer"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white px-3 sm:px-4 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider flex items-center gap-1.5 transition-colors"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            <span class="hidden sm:inline">Mở Map 360° trên Google Maps</span>
+          </a>
+          <button
+            onclick="closeLightbox()"
+            class="p-2 bg-white/10 hover:bg-red-600 rounded-xl text-white transition-colors cursor-pointer"
+            title="Đóng chế độ xem đầy đủ (ESC)"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Khung iframe Street View / Vệ tinh phóng to -->
+      <div class="relative w-full h-[65vh] md:h-[72vh] bg-slate-900">
+        <iframe
+          id="lightbox-iframe"
+          src=""
+          width="100%"
+          height="100%"
+          style="border: 0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Maps Fullscreen View"
+          class="w-full h-full"
+        ></iframe>
+
+        <!-- Nút điều hướng Trước / Sau -->
+        <button
+          id="lightbox-prev"
+          onclick="navigateLightbox(-1)"
+          class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-emerald-700 text-white p-3 sm:p-3.5 rounded-full shadow-2xl border border-white/20 transition-all cursor-pointer"
+          title="Ảnh trước"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button
+          id="lightbox-next"
+          onclick="navigateLightbox(1)"
+          class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 bg-black/70 hover:bg-emerald-700 text-white p-3 sm:p-3.5 rounded-full shadow-2xl border border-white/20 transition-all cursor-pointer"
+          title="Ảnh tiếp theo"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="max-w-7xl mx-auto w-full p-8 sm:p-12 border-t border-slate-200 mt-12 bg-white rounded-t-[3.5rem] shadow-2xl text-center">
+    <p class="text-xs font-black text-slate-800 tracking-tight uppercase tracking-[0.25em]">
+      Hệ thống quản lý dữ liệu hành chính & quy hoạch vệ tinh Vĩnh Long
+    </p>
+    <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-8 mt-6 text-[9px] font-black text-slate-400 uppercase tracking-widest">
+      <div class="flex items-center gap-2 hover:text-emerald-700 transition-colors cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        Dữ liệu đã số hóa
+      </div>
+      <span class="text-slate-200 hidden sm:inline">|</span>
+      <div class="flex items-center gap-2 hover:text-emerald-700 transition-colors cursor-pointer">
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        Real-time Satellite & 360°
+      </div>
+      <span class="text-slate-200 hidden sm:inline">|</span>
+      <div class="bg-emerald-50 px-4 py-2 rounded-full text-emerald-700 shadow-sm border border-emerald-100">
+        Hệ thống cập nhật: 17/12/2026
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT LOGIC & DATA ==================== -->
+  <script>
+    // Bản đồ tổng quan khu vực xã Phong Thạnh chế độ vệ tinh
+    const DEFAULT_COMMUNE_MAP = "https://maps.google.com/maps?q=Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=14&ie=UTF8&iwloc=&output=embed";
+
+    // Danh sách 10 điểm mốc quan trọng tại xã Phong Thạnh (Vĩnh Long) - đã chuẩn hóa theo dữ liệu Google Maps thực tế
+    const LOCATIONS = [
+      {
+        id: 1,
+        featured360: true,
+        name: "UBND Xã Phong Thạnh",
+        mapQuery: "UBND Xã Phong Thạnh, R4RF+42M, Phong Thạnh, Vĩnh Long",
+        category: "ADMIN",
+        type: "Hành chính",
+        coordinate: "9.84031, 106.12256",
+        streetViewCoords: "9.84031, 106.12256",
+        defaultHeading: 180,
+        streetViewHeadings: [180, 90, 270],
+        plusCode: "R4RF+42M",
+        address: "R4RF+42M, Phong Thạnh, Vĩnh Long",
+        description: "Trụ sở hành chính trung tâm của xã Phong Thạnh. Là nơi điều hành các hoạt động chính trị, kinh tế, văn hóa - xã hội và tiếp nhận, giải quyết thủ tục hành chính công cho người dân trên địa bàn.",
+        iconType: "building",
+        iconColorClass: "text-blue-600",
+        googleMapUrl: "https://maps.google.com/maps?q=UBND+X%C3%A3+Phong+Th%E1%BA%A1nh,+R4RF%2B42M,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 2,
+        featured360: true,
+        name: "Chợ Phố Phong Phú",
+        mapQuery: "Chợ Phố Phong Phú, 157 ĐH51, Phong Thạnh, Vĩnh Long",
+        category: "MARKET",
+        type: "Chợ / Giao thương",
+        coordinate: "9.84150, 106.08720",
+        streetViewCoords: "9.84162, 106.08705",
+        defaultHeading: 45,
+        streetViewHeadings: [45, 135, 315],
+        plusCode: "157 ĐH51",
+        address: "157 ĐH51, Phong Thạnh, Vĩnh Long",
+        description: "Khu chợ sầm uất trên tuyến đường ĐH51, xã Phong Thạnh (hoạt động sôi nổi từ sáng sớm 3h - 10h), phục vụ nhu cầu mua bán nhu yếu phẩm, nông sản và thủy sản tươi sống của người dân địa phương.",
+        iconType: "store",
+        iconColorClass: "text-emerald-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%E1%BB%A3+Ph%E1%BB%91+Phong+Ph%C3%BA,+157+%C4%90H51,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 3,
+        featured360: true,
+        name: "Chùa Batkroma (វត្តបាត់ក្រមា)",
+        mapQuery: "Chùa Batkroma, Phong Thạnh, Vĩnh Long",
+        category: "PAGODA",
+        type: "Chùa / Văn hóa Khmer",
+        coordinate: "9.84050, 106.11500",
+        streetViewCoords: "9.84050, 106.11500",
+        defaultHeading: 260,
+        streetViewHeadings: [260, 80, 170],
+        plusCode: "QL54, Phong Thạnh",
+        address: "វត្តបាត់ក្រមា, 54, Phong Thạnh, Vĩnh Long",
+        description: "Ngôi chùa Phật giáo Nam tông Khmer tiêu biểu của xã Phong Thạnh nằm trên trục Quốc lộ 54 với kiến trúc truyền thống đặc sắc, là nơi diễn ra các lễ hội lớn của đồng bào Khmer.",
+        iconType: "landmark",
+        iconColorClass: "text-orange-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%C3%B9a+Batkroma,+54,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 4,
+        featured360: true,
+        name: "Chùa Tà Điêu",
+        mapQuery: "Chùa Tà Điêu, ĐH51, Phong Thạnh, Vĩnh Long",
+        category: "PAGODA",
+        type: "Chùa / Văn hóa Khmer",
+        coordinate: "9.84210, 106.09850",
+        streetViewCoords: "9.84210, 106.09850",
+        defaultHeading: 100,
+        streetViewHeadings: [100, 190, 280],
+        plusCode: "ĐH51, Phong Thạnh",
+        address: "Chùa Tà Điêu, ĐH51, Phong Thạnh, Vĩnh Long",
+        description: "Ngôi chùa Khmer cổ kính và thanh tịnh tọa lạc bên tuyến ĐH51, xã Phong Thạnh. Là điểm sinh hoạt tín ngưỡng, văn hóa quan trọng của cộng đồng địa phương.",
+        iconType: "landmark",
+        iconColorClass: "text-amber-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%C3%B9a+T%C3%A0+%C4%90i%C3%AAu,+%C4%90H51,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 5,
+        featured360: false,
+        name: "Chùa Phước Tường",
+        mapQuery: "Chùa Phước Tường, R3RP+V3J, ĐH51, Phong Thạnh, Vĩnh Long",
+        category: "PAGODA",
+        type: "Chùa / Phật giáo",
+        coordinate: "9.84220, 106.08520",
+        streetViewCoords: "9.84220, 106.08520",
+        defaultHeading: 150,
+        streetViewHeadings: [150, 60, 240],
+        plusCode: "R3RP+V3J",
+        address: "R3RP+V3J, ĐH51, Phong Thạnh, Vĩnh Long",
+        description: "Ngôi chùa thanh tịnh gắn liền với đời sống tín ngưỡng, tâm linh và các hoạt động từ thiện xã hội của Phật tử và người dân xã Phong Thạnh.",
+        iconType: "landmark",
+        iconColorClass: "text-rose-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%C3%B9a+Ph%C6%B0%E1%BB%9Bc+T%C6%B0%E1%BB%9Dng,+R3RP%2BV3J,+%C4%90H51,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 6,
+        featured360: false,
+        name: "Chùa Veluvana",
+        mapQuery: "Chùa Veluvana, 193 ĐH51, Ấp II, Phong Thạnh, Vĩnh Long",
+        category: "PAGODA",
+        type: "Chùa / Phật giáo",
+        coordinate: "9.84180, 106.08650",
+        streetViewCoords: "9.84180, 106.08650",
+        defaultHeading: 20,
+        streetViewHeadings: [20, 110, 200],
+        plusCode: "193 ĐH51, Ấp II",
+        address: "193 ĐH51, Ấp II, Phong Thạnh, Vĩnh Long",
+        description: "Ngôi chùa tọa lạc tại Ấp II, xã Phong Thạnh, là không gian tu tập yên bình và điểm chiêm bái quen thuộc của bà con Phật tử trong vùng.",
+        iconType: "landmark",
+        iconColorClass: "text-orange-500",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%C3%B9a+Veluvana,+193+%C4%90H51,+%E1%BA%A4p+II,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 7,
+        featured360: false,
+        name: "Miễu Bà Chúa Xứ Phong Phú",
+        mapQuery: "Miễu Bà Chúa Xứ Phong Phú, R3VM+RH3, Phong Thạnh, Vĩnh Long",
+        category: "ADMIN",
+        type: "Di tích / Tín ngưỡng Dân gian",
+        coordinate: "9.84450, 106.08390",
+        streetViewCoords: "9.84450, 106.08390",
+        defaultHeading: 120,
+        streetViewHeadings: [120, 30, 210],
+        plusCode: "R3VM+RH3",
+        address: "R3VM+RH3, Phong Thạnh, Vĩnh Long",
+        description: "Địa điểm tín ngưỡng dân gian lâu đời tại khu vực Phong Phú, xã Phong Thạnh, thu hút đông đảo người dân đến viếng lễ và cầu bình an.",
+        iconType: "landmark",
+        iconColorClass: "text-red-700",
+        googleMapUrl: "https://maps.google.com/maps?q=Mi%E1%BB%85u+B%C3%A0+Ch%C3%BAa+X%E1%BB%A9+Phong+Ph%C3%BA,+R3VM%2BRH3,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 8,
+        featured360: false,
+        name: "Chợ Chồm Hỗm (Phong Thạnh)",
+        mapQuery: "Chợ Chồm Hỗm, Phong Thạnh, Vĩnh Long",
+        category: "MARKET",
+        type: "Chợ / Giao thương",
+        coordinate: "9.84080, 106.12010",
+        streetViewCoords: "9.84080, 106.12010",
+        defaultHeading: 170,
+        streetViewHeadings: [170, 80, 260],
+        plusCode: "Phong Thạnh, Vĩnh Long",
+        address: "Phong Thạnh, Vĩnh Long",
+        description: "Điểm mua bán sinh hoạt cộng đồng đặc trưng của người dân địa phương tại khu vực trung tâm xã Phong Thạnh.",
+        iconType: "store",
+        iconColorClass: "text-teal-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Ch%E1%BB%A3+Ch%E1%BB%93m+H%E1%BB%97m,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 9,
+        featured360: false,
+        name: "Khu dân cư Ấp 1 Phong Thạnh",
+        mapQuery: "R4P8+468, Phong Thạnh, Vĩnh Long",
+        category: "ADMIN",
+        type: "Khu dân cư / Hành chính",
+        coordinate: "9.83530, 106.11560",
+        streetViewCoords: "9.83530, 106.11560",
+        defaultHeading: 210,
+        streetViewHeadings: [210, 120, 300],
+        plusCode: "R4P8+468",
+        address: "R4P8+468, Phong Thạnh, Vĩnh Long",
+        description: "Khu vực dân cư trọng điểm thuộc Ấp 1, xã Phong Thạnh với hệ thống giao thông nông thôn kết nối thuận tiện.",
+        iconType: "building",
+        iconColorClass: "text-green-600",
+        googleMapUrl: "https://maps.google.com/maps?q=R4P8%2B468,+Phong+Th%E1%BA%A1nh,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        id: 10,
+        featured360: false,
+        name: "Trạm Y tế Xã Phong Thạnh",
+        mapQuery: "Trạm Y Tế Xã Phong Thạnh, Cầu Kè, Vĩnh Long",
+        category: "ADMIN",
+        type: "Hành chính / Y tế",
+        coordinate: "9.85810, 106.04660",
+        streetViewCoords: "9.85810, 106.04660",
+        defaultHeading: 90,
+        streetViewHeadings: [90, 180, 360],
+        plusCode: "Cầu Kè, Vĩnh Long",
+        address: "Xã Phong Thạnh, Cầu Kè, Vĩnh Long",
+        description: "Cơ sở y tế tuyến xã đảm nhận công tác khám chữa bệnh ban đầu, tiêm chủng mở rộng và chăm sóc sức khỏe cộng đồng cho nhân dân xã Phong Thạnh.",
+        iconType: "building",
+        iconColorClass: "text-sky-600",
+        googleMapUrl: "https://maps.google.com/maps?q=Tr%E1%BA%A1m+Y+T%E1%BA%BF+X%C3%A3+Phong+Th%E1%BA%A1nh,+C%E1%BA%A7u+K%C3%A8,+V%C4%A9nh+Long&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+      }
+    ];
+
+    // Trạng thái ứng dụng
+    let state = {
+      activeLocationId: null,
+      selectedCategory: 'ALL',
+      searchQuery: '',
+      isSearchDropdownOpen: false,
+      highlightedSuggestionIndex: -1,
+      showAllOverviewMedia: false,
+      lightboxIndex: null,
+      currentDisplayedMedia: []
+    };
+
+    // Trả về mã SVG biểu tượng theo loại địa điểm
+    function getIconSvg(type, size = 20, extraClass = '') {
+      if (type === 'building') {
+        return `<svg class="${extraClass}" xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>`;
+      }
+      if (type === 'store') {
+        return `<svg class="${extraClass}" xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg>`;
+      }
+      return `<svg class="${extraClass}" xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>`;
+    }
+
+    // Lấy địa điểm đang được chọn
+    function getActiveLocation() {
+      return LOCATIONS.find((l) => l.id === state.activeLocationId) || null;
+    }
+
+    // Chuẩn hóa chuỗi tiếng Việt không dấu để tìm kiếm chính xác
+    function normalizeVietnamese(str) {
+      return (str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/g, 'd')
+        .trim();
+    }
+
+    // Lấy danh sách địa điểm theo bộ lọc danh mục và từ khóa tìm kiếm
+    function getFilteredLocations() {
+      const normalizedKeyword = normalizeVietnamese(state.searchQuery);
+      return LOCATIONS.filter((l) => {
+        const matchesCategory = state.selectedCategory === 'ALL' || l.category === state.selectedCategory;
+        if (!matchesCategory) return false;
+        if (!normalizedKeyword) return true;
+
+        const searchableText = normalizeVietnamese(`${l.name} ${l.type} ${l.address} ${l.description}`);
+        return searchableText.includes(normalizedKeyword);
+      });
+    }
+
+    // Lấy danh sách đề xuất trên toàn bộ điểm mốc theo từ khóa đang nhập
+    function getSearchSuggestions() {
+      const normalizedKeyword = normalizeVietnamese(state.searchQuery);
+      if (!normalizedKeyword) return [];
+      return LOCATIONS.filter((l) => {
+        const searchableText = normalizeVietnamese(`${l.name} ${l.type} ${l.address}`);
+        return searchableText.includes(normalizedKeyword);
+      });
+    }
+
+    // Tạo danh sách 4 góc nhìn Vệ tinh & Street View 360° cho 1 điểm mốc
+    function getLocationGoogleMedia(loc) {
+      const encodedQuery = encodeURIComponent(loc.mapQuery || `${loc.name}, Phong Thạnh, Cầu Kè, Vĩnh Long`);
+      const svCoords = (loc.streetViewCoords || loc.coordinate).replace(/\s+/g, '');
+      const [h1, h2, h3] = loc.streetViewHeadings || [15, 135, 255];
+
+      return [
+        {
+          id: `${loc.id}-1`,
+          title: `Toàn cảnh vệ tinh - ${loc.name}`,
+          source: `Google Maps Satellite • Zoom 19x`,
+          badge: "Vệ tinh",
+          embedUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=19&ie=UTF8&iwloc=&output=embed`,
+          streetViewUrl: `https://maps.google.com/maps?layer=c&cbll=${svCoords}&cbp=12,${h1},0,0,0&output=svembed`,
+          satelliteUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=19&ie=UTF8&iwloc=&output=embed`,
+          externalUrl: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${svCoords}&heading=${h1}`,
+          locationName: loc.name,
+          coordinate: loc.plusCode || loc.coordinate
+        },
+        {
+          id: `${loc.id}-2`,
+          title: `Khu vực tuyến đường - ${loc.name}`,
+          source: `Google Maps Satellite • Zoom 18x`,
+          badge: "Vệ tinh",
+          embedUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=18&ie=UTF8&iwloc=&output=embed`,
+          streetViewUrl: `https://maps.google.com/maps?layer=c&cbll=${svCoords}&cbp=12,${h2},0,0,0&output=svembed`,
+          satelliteUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=18&ie=UTF8&iwloc=&output=embed`,
+          externalUrl: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${svCoords}&heading=${h2}`,
+          locationName: loc.name,
+          coordinate: loc.plusCode || loc.coordinate
+        },
+        {
+          id: `${loc.id}-3`,
+          title: `Bản đồ hỗn hợp xung quanh - ${loc.name}`,
+          source: `Google Maps Hybrid • Zoom 17x`,
+          badge: "Vệ tinh",
+          embedUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=h&z=17&ie=UTF8&iwloc=&output=embed`,
+          streetViewUrl: `https://maps.google.com/maps?layer=c&cbll=${svCoords}&cbp=12,${h3},0,0,0&output=svembed`,
+          satelliteUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=h&z=17&ie=UTF8&iwloc=&output=embed`,
+          externalUrl: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${svCoords}&heading=${h3}`,
+          locationName: loc.name,
+          coordinate: loc.plusCode || loc.coordinate
+        },
+        {
+          id: `${loc.id}-4`,
+          title: `Ảnh vệ tinh cận cảnh công trình - ${loc.name}`,
+          source: "Google Maps Satellite • Zoom 20x",
+          badge: "Vệ tinh chi tiết",
+          embedUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=20&ie=UTF8&iwloc=&output=embed`,
+          streetViewUrl: `https://maps.google.com/maps?layer=c&cbll=${svCoords}&cbp=12,${h1},0,0,0&output=svembed`,
+          satelliteUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=20&ie=UTF8&iwloc=&output=embed`,
+          externalUrl: `https://www.google.com/maps/search/?api=1&query=${encodedQuery}`,
+          locationName: loc.name,
+          coordinate: loc.plusCode || loc.coordinate
+        }
+      ];
+    }
+
+    // Chuyển đổi nhanh giữa chế độ Vệ tinh và 360° trên từng khung
+    function toggleCardViewMode(cardId, mode) {
+      const iframe = document.getElementById(`iframe-${cardId}`);
+      const btn360 = document.getElementById(`btn-360-${cardId}`);
+      const btnSat = document.getElementById(`btn-sat-${cardId}`);
+      const badge = document.getElementById(`badge-${cardId}`);
+      const item = state.currentDisplayedMedia.find((m) => m.id === cardId);
+      if (!iframe || !item) return;
+
+      if (mode === 'sat') {
+        iframe.src = item.satelliteUrl || item.embedUrl;
+        if (badge) badge.innerHTML = `<span class="w-1.5 h-1.5 bg-blue-400 rounded-full"></span>Vệ tinh`;
+        if (btnSat) btnSat.className = 'px-2 py-0.5 rounded-md bg-emerald-700 text-white text-[9px] font-black uppercase cursor-pointer';
+        if (btn360) btn360.className = 'px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 text-[9px] font-black uppercase cursor-pointer';
+      } else {
+        iframe.src = item.streetViewUrl || item.embedUrl;
+        if (badge) badge.innerHTML = `<span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></span>3D 360°`;
+        if (btn360) btn360.className = 'px-2 py-0.5 rounded-md bg-emerald-700 text-white text-[9px] font-black uppercase cursor-pointer';
+        if (btnSat) btnSat.className = 'px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 text-[9px] font-black uppercase cursor-pointer';
+      }
+    }
+
+    // ==================== CÁC HÀM ĐIỀU KHIỂN SỰ KIỆN ====================
+
+    function openSearchDropdown() {
+      state.isSearchDropdownOpen = true;
+      renderSearchSuggestions();
+    }
+
+    function closeSearchDropdown() {
+      state.isSearchDropdownOpen = false;
+      state.highlightedSuggestionIndex = -1;
+      renderSearchSuggestions();
+    }
+
+    function applyQuickKeyword(keyword) {
+      const inputEl = document.getElementById('location-search-input');
+      if (inputEl) {
+        inputEl.value = keyword;
+        inputEl.focus();
+      }
+      state.selectedCategory = 'ALL';
+      state.searchQuery = keyword;
+      state.isSearchDropdownOpen = true;
+      state.highlightedSuggestionIndex = -1;
+      state.lightboxIndex = null;
+      renderSidebar();
+      renderSearchSuggestions();
+      renderMediaGallery();
+    }
+
+    function pickSuggestedLocation(locationId) {
+      const targetLoc = LOCATIONS.find((l) => l.id === locationId);
+      if (!targetLoc) return;
+
+      const inputEl = document.getElementById('location-search-input');
+      if (inputEl) {
+        inputEl.value = targetLoc.name;
+      }
+      state.selectedCategory = 'ALL';
+      state.searchQuery = targetLoc.name;
+      state.isSearchDropdownOpen = false;
+      state.highlightedSuggestionIndex = -1;
+      selectLocation(locationId);
+    }
+
+    function handleSearchKeydown(event) {
+      const suggestions = getSearchSuggestions();
+      if (event.key === 'Escape') {
+        closeSearchDropdown();
+        return;
+      }
+      if (!state.isSearchDropdownOpen || suggestions.length === 0) return;
+
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        state.highlightedSuggestionIndex = (state.highlightedSuggestionIndex + 1) % suggestions.length;
+        renderSearchSuggestions();
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        state.highlightedSuggestionIndex = (state.highlightedSuggestionIndex - 1 + suggestions.length) % suggestions.length;
+        renderSearchSuggestions();
+      } else if (event.key === 'Enter' && state.highlightedSuggestionIndex >= 0) {
+        event.preventDefault();
+        const chosen = suggestions[state.highlightedSuggestionIndex];
+        if (chosen) pickSuggestedLocation(chosen.id);
+      }
+    }
+
+    function setSearchQuery(value) {
+      state.searchQuery = value;
+      state.isSearchDropdownOpen = true;
+      state.highlightedSuggestionIndex = -1;
+      state.lightboxIndex = null;
+      renderSidebar();
+      renderSearchSuggestions();
+      renderMediaGallery();
+    }
+
+    function clearSearchQuery() {
+      state.searchQuery = '';
+      state.isSearchDropdownOpen = true;
+      state.highlightedSuggestionIndex = -1;
+      state.lightboxIndex = null;
+      const inputEl = document.getElementById('location-search-input');
+      if (inputEl) {
+        inputEl.value = '';
+        inputEl.focus();
+      }
+      renderSidebar();
+      renderSearchSuggestions();
+      renderMediaGallery();
+    }
+
+    function resetFiltersAndSearch() {
+      state.selectedCategory = 'ALL';
+      state.searchQuery = '';
+      state.isSearchDropdownOpen = false;
+      state.highlightedSuggestionIndex = -1;
+      state.lightboxIndex = null;
+      const inputEl = document.getElementById('location-search-input');
+      if (inputEl) inputEl.value = '';
+      renderSidebar();
+      renderSearchSuggestions();
+      renderMediaGallery();
+    }
+
+    function setCategory(categoryKey) {
+      state.selectedCategory = categoryKey;
+      state.lightboxIndex = null;
+      renderAll();
+    }
+
+    function selectLocation(locationId) {
+      state.activeLocationId = locationId;
+      state.lightboxIndex = null;
+      renderAll();
+
+      // Trên thiết bị di động, cuộn mượt tới khung bản đồ khi chọn địa điểm
+      if (locationId !== null && window.innerWidth < 1024) {
+        const mapEl = document.getElementById('main-satellite-iframe');
+        if (mapEl) {
+          mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
+    function toggleOverviewMedia() {
+      state.showAllOverviewMedia = !state.showAllOverviewMedia;
+      renderMediaGallery();
+    }
+
+    function openLightbox(index) {
+      state.lightboxIndex = index;
+      renderLightbox();
+    }
+
+    function closeLightbox() {
+      state.lightboxIndex = null;
+      renderLightbox();
+    }
+
+    function navigateLightbox(step) {
+      const total = state.currentDisplayedMedia.length;
+      if (total <= 1 || state.lightboxIndex === null) return;
+      state.lightboxIndex = (state.lightboxIndex + step + total) % total;
+      renderLightbox();
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target.id === 'lightbox-modal') {
+        closeLightbox();
+      }
+    }
+
+    // Hỗ trợ phím tắt ESC, mũi tên trái/phải khi mở Lightbox
+    document.addEventListener('keydown', (e) => {
+      if (state.lightboxIndex === null) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      if (e.key === 'ArrowRight') navigateLightbox(1);
+    });
+
+    // Đóng hộp đề xuất tìm kiếm khi nhấn ra ngoài khung tìm kiếm
+    document.addEventListener('click', (e) => {
+      const wrapper = document.getElementById('search-box-wrapper');
+      if (wrapper && !wrapper.contains(e.target) && state.isSearchDropdownOpen) {
+        closeSearchDropdown();
+      }
+    });
+
+    // ==================== CÁC HÀM RENDER GIAO DIỆN ====================
+
+    function renderSidebar() {
+      const filtered = getFilteredLocations();
+      document.getElementById('location-count-label').textContent = `Điểm mốc (${filtered.length})`;
+
+      const clearBtn = document.getElementById('btn-clear-search');
+      if (clearBtn) {
+        if (state.searchQuery.trim().length > 0) {
+          clearBtn.classList.remove('hidden');
+        } else {
+          clearBtn.classList.add('hidden');
+        }
+      }
+
+      const tabs = [
+        { key: 'ALL', label: `Tất cả (${LOCATIONS.length})` },
+        { key: 'MARKET', label: `Chợ (${LOCATIONS.filter(l => l.category === 'MARKET').length})` },
+        { key: 'PAGODA', label: `Chùa (${LOCATIONS.filter(l => l.category === 'PAGODA').length})` },
+        { key: 'ADMIN', label: 'Hành chính / Di tích' }
+      ];
+
+      document.getElementById('category-tabs').innerHTML = tabs.map((tab) => {
+        const isSelected = state.selectedCategory === tab.key;
+        const btnClass = isSelected
+          ? 'bg-emerald-700 text-white shadow-sm'
+          : 'bg-white text-slate-600 border border-slate-200 hover:border-emerald-300';
+        return `
+          <button
+            onclick="setCategory('${tab.key}')"
+            class="px-3 py-1.5 rounded-xl text-[10px] font-black uppercase tracking-tight transition-all cursor-pointer ${btnClass}"
+          >
+            ${tab.label}
+          </button>
+        `;
+      }).join('');
+
+      const listContainer = document.getElementById('locations-list');
+      if (filtered.length === 0) {
+        listContainer.innerHTML = `
+          <div class="py-10 px-4 text-center bg-slate-50 rounded-2xl border border-dashed border-slate-200">
+            <p class="text-xs font-black text-slate-600 uppercase">Không tìm thấy địa điểm phù hợp</p>
+            <p class="text-[11px] text-slate-400 mt-1">Thử tìm với từ khóa khác hoặc đặt lại bộ lọc.</p>
+            <button
+              type="button"
+              onclick="resetFiltersAndSearch()"
+              class="mt-3 px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white text-[10px] font-black uppercase rounded-xl transition-colors cursor-pointer"
+            >
+              Hiển thị lại tất cả
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      listContainer.innerHTML = filtered.map((loc) => {
+        const isActive = state.activeLocationId === loc.id;
+        const cardClass = isActive
+          ? 'bg-emerald-700 border-emerald-600 shadow-xl scale-[1.02] ring-4 ring-emerald-100'
+          : 'bg-white border-slate-100 hover:border-emerald-200 hover:bg-slate-50 shadow-sm';
+        const iconWrapClass = isActive ? 'bg-white/20 text-white' : `bg-slate-100 ${loc.iconColorClass}`;
+        const titleClass = isActive ? 'text-white' : 'text-slate-800';
+        const subClass = isActive ? 'text-emerald-100' : 'text-slate-400';
+
+        return `
+          <button
+            onclick="selectLocation(${loc.id})"
+            class="w-full text-left p-4 rounded-2xl transition-all flex items-center gap-4 border-2 cursor-pointer ${cardClass}"
+          >
+            <div class="p-3 rounded-xl transition-colors ${iconWrapClass}">
+              ${getIconSvg(loc.iconType, 20, isActive ? 'text-white' : '')}
+            </div>
+            <div class="flex-1 overflow-hidden">
+              <p class="text-sm font-black uppercase tracking-tighter leading-tight truncate ${titleClass}">
+                ${loc.name}
+              </p>
+              <p class="text-[10px] font-bold mt-0.5 ${subClass}">
+                ${loc.type}
+              </p>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderSearchSuggestions() {
+      const dropdownEl = document.getElementById('search-suggestions');
+      if (!dropdownEl) return;
+
+      if (!state.isSearchDropdownOpen) {
+        dropdownEl.classList.add('hidden');
+        return;
+      }
+
+      const rawKeyword = state.searchQuery.trim();
+      dropdownEl.classList.remove('hidden');
+
+      // Khi chưa nhập từ khóa: hiển thị các từ khóa gợi ý nhanh
+      if (!rawKeyword) {
+        const quickTags = ['Chợ', 'Chùa', 'UBND', 'Batkroma', 'Phong Phú'];
+        dropdownEl.innerHTML = `
+          <div class="p-3 bg-slate-50/90">
+            <p class="text-[10px] font-black text-slate-400 uppercase tracking-wider mb-2">Gợi ý tìm kiếm nhanh</p>
+            <div class="flex flex-wrap gap-1.5">
+              ${quickTags.map((tag) => `
+                <button
+                  type="button"
+                  onclick="applyQuickKeyword('${tag}')"
+                  class="px-2.5 py-1 bg-white hover:bg-emerald-700 text-slate-700 hover:text-white border border-slate-200 hover:border-emerald-700 rounded-lg text-[11px] font-bold transition-colors cursor-pointer shadow-2xs"
+                >
+                  ${tag}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const suggestions = getSearchSuggestions();
+      if (suggestions.length === 0) {
+        dropdownEl.innerHTML = `
+          <div class="p-3.5 text-center bg-white">
+            <p class="text-[11px] font-bold text-slate-500">Không có đề xuất cho "<span class="text-slate-800">${rawKeyword}</span>"</p>
+          </div>
+        `;
+        return;
+      }
+
+      dropdownEl.innerHTML = `
+        <div class="px-3.5 py-2 bg-slate-50 border-b border-slate-100 flex items-center justify-between">
+          <span class="text-[10px] font-black text-emerald-700 uppercase tracking-wider">
+            Đề xuất phù hợp (${suggestions.length})
+          </span>
+          <span class="text-[9px] font-bold text-slate-400">Nhấn để chọn</span>
+        </div>
+        <div class="max-h-64 overflow-y-auto custom-scrollbar divide-y divide-slate-100">
+          ${suggestions.map((loc, idx) => {
+            const isHighlighted = idx === state.highlightedSuggestionIndex;
+            const rowBg = isHighlighted ? 'bg-emerald-50' : 'bg-white hover:bg-emerald-50/70';
+            return `
+              <button
+                type="button"
+                onclick="pickSuggestedLocation(${loc.id})"
+                class="w-full text-left px-3.5 py-2.5 flex items-center gap-3 transition-colors cursor-pointer ${rowBg}"
+              >
+                <div class="p-2 rounded-xl bg-slate-100 ${loc.iconColorClass} shrink-0">
+                  ${getIconSvg(loc.iconType, 16)}
+                </div>
+                <div class="flex-1 min-w-0">
+                  <p class="text-xs font-black text-slate-800 uppercase tracking-tight truncate">
+                    ${loc.name}
+                  </p>
+                  <p class="text-[10px] font-semibold text-slate-500 truncate mt-0.5">
+                    ${loc.type} • ${loc.address}
+                  </p>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderMainMap() {
+      const activeLoc = getActiveLocation();
+      const mapIframe = document.getElementById('main-satellite-iframe');
+      const resetBtn = document.getElementById('btn-reset-map');
+      const defaultBadge = document.getElementById('default-map-badge');
+
+      const targetUrl = activeLoc ? activeLoc.googleMapUrl : DEFAULT_COMMUNE_MAP;
+      if (mapIframe.getAttribute('src') !== targetUrl) {
+        mapIframe.setAttribute('src', targetUrl);
+      }
+
+      if (activeLoc) {
+        resetBtn.classList.remove('hidden');
+        resetBtn.classList.add('flex');
+        defaultBadge.classList.add('hidden');
+      } else {
+        resetBtn.classList.add('hidden');
+        resetBtn.classList.remove('flex');
+        defaultBadge.classList.remove('hidden');
+      }
+    }
+
+    function renderDetailCard() {
+      const activeLoc = getActiveLocation();
+      const container = document.getElementById('location-detail-container');
+
+      if (!activeLoc) {
+        container.innerHTML = `
+          <div class="bg-white border-2 border-dashed border-slate-200 p-10 sm:p-16 rounded-[3.5rem] flex flex-col items-center justify-center text-slate-400 text-center shadow-inner relative overflow-hidden group hover:bg-slate-50 transition-colors">
+            <div class="absolute inset-0 opacity-[0.02] pointer-events-none" style="background-image: radial-gradient(#10b981 1px, transparent 1px); background-size: 30px 30px;"></div>
+            <div class="bg-slate-50 p-7 sm:p-8 rounded-full shadow-inner mb-6 transition-transform group-hover:rotate-12">
+              <svg class="opacity-15 text-emerald-700" xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <p class="text-xs font-black uppercase tracking-[0.25em] text-slate-500">Trung tâm điều hành vệ tinh</p>
+            <p class="text-[11px] font-bold mt-3 italic text-slate-400 max-w-sm leading-relaxed">
+              Vui lòng nhấn chọn các <strong>Điểm mốc quan trọng</strong> (Hành chính, Khu tưởng niệm, Chùa, Chợ) ở cột bên trái để quan sát hình ảnh vệ tinh và bản đồ 360° thực tế tại khu vực đó.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      const svCoords = (activeLoc.streetViewCoords || activeLoc.coordinate).replace(/\s+/g, '');
+      const heading = activeLoc.defaultHeading || 25;
+      const google360Url = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${svCoords}&heading=${heading}`;
+
+      container.innerHTML = `
+        <div class="bg-white p-6 sm:p-8 rounded-[2.5rem] shadow-2xl border-t-8 border-emerald-700 animate-fade-slide-up relative overflow-hidden">
+          <div class="absolute top-0 right-0 p-10 opacity-[0.04] pointer-events-none rotate-12 text-emerald-900">
+            ${getIconSvg(activeLoc.iconType, 120)}
+          </div>
+          
+          <div class="flex justify-between items-start gap-4 mb-8 relative z-10">
+            <div class="flex items-center gap-4 sm:gap-6">
+              <div class="p-4 sm:p-5 bg-emerald-50 rounded-[1.5rem] border border-emerald-100 ${activeLoc.iconColorClass} shadow-inner transition-transform hover:rotate-3 shrink-0">
+                ${getIconSvg(activeLoc.iconType, 28)}
+              </div>
+              <div>
+                <span class="bg-emerald-700 text-white text-[10px] font-black uppercase px-4 py-1.5 rounded-full tracking-widest shadow-lg shadow-emerald-200 inline-block">
+                  ${activeLoc.type}
+                </span>
+                <h3 class="text-xl sm:text-3xl font-black text-slate-800 mt-3 tracking-tighter uppercase leading-tight">
+                  ${activeLoc.name}
+                </h3>
+              </div>
+            </div>
+            <button
+              onclick="selectLocation(null)"
+              class="p-3 sm:p-3.5 hover:bg-slate-100 rounded-full text-slate-400 transition-all active:scale-90 shadow-sm border border-slate-100 cursor-pointer shrink-0"
+              title="Đóng thông tin"
+            >
+              <svg class="rotate-45" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
+            </button>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 relative z-10">
+            <div class="space-y-4">
+              <!-- Tọa độ GPS -->
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeLoc.coordinate)}"
+                target="_blank"
+                rel="noreferrer"
+                class="flex items-center gap-4 sm:gap-5 bg-slate-50 p-5 rounded-[2rem] border border-slate-100 transition-all hover:bg-white hover:shadow-xl hover:border-emerald-100 group shadow-sm cursor-pointer"
+              >
+                <div class="bg-red-100 p-3 rounded-full text-red-500 group-hover:scale-110 transition-transform shadow-sm shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <p class="text-[10px] text-slate-400 font-black uppercase tracking-wider">Tọa độ GPS Vệ tinh</p>
+                  <p class="text-sm font-black text-slate-700 mt-0.5">${activeLoc.coordinate}</p>
+                </div>
+              </a>
+
+              <!-- Địa chỉ / Dẫn đường -->
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(activeLoc.coordinate)}"
+                target="_blank"
+                rel="noreferrer"
+                class="flex items-center gap-4 sm:gap-5 bg-slate-50 p-5 rounded-[2rem] border border-slate-100 transition-all hover:bg-white hover:shadow-xl hover:border-blue-100 group shadow-sm cursor-pointer"
+                title="Nhấn để mở dẫn đường trên Google Maps"
+              >
+                <div class="bg-blue-100 p-3 rounded-full text-blue-500 group-hover:scale-110 transition-transform shadow-sm shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                </div>
+                <div>
+                  <p class="text-[10px] text-slate-400 font-black uppercase tracking-wider">Địa chỉ / Vị trí (Nhấn dẫn đường)</p>
+                  <p class="text-sm font-black text-slate-700 leading-snug mt-0.5">${activeLoc.address}</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="text-sm text-slate-700 leading-relaxed bg-emerald-50/50 p-7 sm:p-8 rounded-[2.5rem] border border-emerald-100 italic relative group hover:bg-white transition-colors duration-500 shadow-inner flex items-center">
+              <span class="absolute -top-3 left-8 sm:left-10 bg-white px-5 py-1 text-[10px] font-black text-emerald-700 uppercase border border-emerald-100 rounded-full shadow-lg not-italic">
+                Dữ liệu mô tả
+              </span>
+              <div class="font-semibold leading-relaxed relative">
+                <span class="text-3xl text-emerald-200 absolute -top-4 -left-3 font-serif">“</span>
+                ${activeLoc.description}
+                <span class="text-3xl text-emerald-200 absolute -bottom-7 -right-1 font-serif">”</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 relative z-10">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(activeLoc.coordinate)}"
+              target="_blank"
+              rel="noreferrer"
+              class="flex-1 bg-slate-900 text-white font-black py-4 sm:py-5 rounded-[1.5rem] hover:bg-emerald-700 transition-all flex items-center justify-center gap-3 shadow-2xl shadow-slate-300 uppercase tracking-[0.12em] text-xs active:scale-[0.98]"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              MỞ DẪN ĐƯỜNG GOOGLE MAPS
+            </a>
+            <a
+              href="${google360Url}"
+              target="_blank"
+              rel="noreferrer"
+              class="flex-1 bg-emerald-700 text-white font-black py-4 sm:py-5 rounded-[1.5rem] hover:bg-emerald-800 transition-all flex items-center justify-center gap-3 shadow-xl shadow-emerald-200 uppercase tracking-[0.12em] text-xs active:scale-[0.98]"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              MỞ MAP 360° TRÊN GOOGLE MAPS
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMediaGallery() {
+      const activeLoc = getActiveLocation();
+      const filtered = getFilteredLocations();
+      
+      // Mặc định ưu tiên hiển thị 4 địa điểm nổi bật (featured360) nếu đang ở chế độ tổng quan và không tìm kiếm
+      const isDefaultOverview = !activeLoc && state.selectedCategory === 'ALL' && !state.searchQuery.trim() && !state.showAllOverviewMedia;
+      const overviewPool = isDefaultOverview
+        ? LOCATIONS.filter((l) => l.featured360).slice(0, 4)
+        : (state.showAllOverviewMedia ? filtered : filtered.slice(0, 4));
+
+      const displayedMedia = activeLoc
+        ? getLocationGoogleMedia(activeLoc)
+        : overviewPool.map((loc) => {
+            const encodedQuery = encodeURIComponent(loc.mapQuery || `${loc.name}, Phong Thạnh, Cầu Kè, Vĩnh Long`);
+            const svCoords = (loc.streetViewCoords || loc.coordinate).replace(/\s+/g, '');
+            const heading = loc.defaultHeading || 25;
+            return {
+              id: `overview-${loc.id}`,
+              title: loc.name,
+              source: `${loc.type} • Vệ tinh / 3D 360°`,
+              badge: "Vệ tinh",
+              embedUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=18&ie=UTF8&iwloc=&output=embed`,
+              streetViewUrl: `https://maps.google.com/maps?layer=c&cbll=${svCoords}&cbp=12,${heading},0,0,0&output=svembed`,
+              satelliteUrl: `https://maps.google.com/maps?q=${encodedQuery}&t=k&z=18&ie=UTF8&iwloc=&output=embed`,
+              externalUrl: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${svCoords}&heading=${heading}`,
+              locationName: loc.name,
+              coordinate: loc.plusCode || loc.coordinate,
+              locationId: loc.id
+            };
+          });
+
+      state.currentDisplayedMedia = displayedMedia;
+
+      const subtitleEl = document.getElementById('media-gallery-subtitle');
+      subtitleEl.textContent = activeLoc
+        ? `Đang hiển thị 4 góc chụp Street View 360° & Vệ tinh tại: ${activeLoc.name}`
+        : `Hiển thị ${overviewPool.length} bản đồ 360° địa điểm nổi bật tại xã Phong Thạnh`;
+
+      // Cập nhật nút Thu gọn / Hiển thị tất cả
+      const toggleBtn = document.getElementById('btn-toggle-overview-media');
+      if (!activeLoc && filtered.length > 4) {
+        toggleBtn.classList.remove('hidden');
+        toggleBtn.classList.add('inline-flex');
+        toggleBtn.textContent = state.showAllOverviewMedia
+          ? 'Thu gọn (4 điểm nổi bật)'
+          : `Hiển thị tất cả (${filtered.length} điểm)`;
+      } else {
+        toggleBtn.classList.add('hidden');
+        toggleBtn.classList.remove('inline-flex');
+      }
+
+      // Cập nhật liên kết Google Maps gốc
+      const sourceLink = document.getElementById('link-google-maps-source');
+      sourceLink.href = activeLoc
+        ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activeLoc.mapQuery || activeLoc.name + ' ' + activeLoc.coordinate)}`
+        : "https://www.google.com/maps/search/?api=1&query=Phong+Th%E1%BA%A1nh,+C%E1%BA%A7u+K%C3%A8,+V%C4%A9nh+Long";
+
+      // Render các thẻ hình ảnh 360° trực tiếp
+      document.getElementById('media-grid').innerHTML = displayedMedia.map((media, idx) => {
+        const footerLeft = media.locationId
+          ? `<button onclick="selectLocation(${media.locationId})" class="text-[10px] font-black text-emerald-700 hover:text-emerald-800 uppercase flex items-center gap-1 cursor-pointer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+              Xem 4 góc 360°
+            </button>`
+          : `<span class="text-[10px] font-bold text-slate-400">GPS: ${media.coordinate}</span>`;
+
+        const isSatOnly = media.badge === 'Vệ tinh chi tiết';
+        const is3D = media.badge === '3D 360°';
+        const toggleButtons = !isSatOnly ? `
+          <div class="flex items-center gap-1 bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+            <button id="btn-360-${media.id}" type="button" onclick="toggleCardViewMode('${media.id}', '360')" class="px-2 py-0.5 rounded-md ${is3D ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'} text-[9px] font-black uppercase cursor-pointer">3D 360°</button>
+            <button id="btn-sat-${media.id}" type="button" onclick="toggleCardViewMode('${media.id}', 'sat')" class="px-2 py-0.5 rounded-md ${is3D ? 'bg-slate-100 text-slate-600 hover:bg-slate-200' : 'bg-emerald-700 text-white'} text-[9px] font-black uppercase cursor-pointer">Vệ tinh</button>
+          </div>
+        ` : '';
+
+        return `
+          <div class="group bg-slate-50 rounded-[1.75rem] border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl hover:border-emerald-300 transition-all flex flex-col">
+            <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
+              <iframe
+                id="iframe-${media.id}"
+                src="${media.embedUrl}"
+                width="100%"
+                height="100%"
+                style="border: 0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="${media.title}"
+                class="w-full h-full object-cover"
+              ></iframe>
+
+              <div id="badge-${media.id}" class="absolute top-3 left-3 z-10 bg-black/70 backdrop-blur-md text-white px-3 py-1 rounded-full text-[9px] font-black uppercase tracking-wider flex items-center gap-1.5 pointer-events-none border border-white/15">
+                <span class="w-1.5 h-1.5 ${is3D ? 'bg-emerald-400 animate-pulse' : 'bg-blue-400'} rounded-full"></span>
+                ${media.badge}
+              </div>
+
+              <button
+                onclick="openLightbox(${idx})"
+                class="absolute top-3 right-3 z-10 bg-white/95 hover:bg-emerald-700 text-slate-800 hover:text-white p-2 rounded-xl shadow-lg transition-all flex items-center gap-1.5 text-[10px] font-black uppercase cursor-pointer"
+                title="Phóng to xem bản đồ 360° đầy đủ"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg>
+                <span class="hidden sm:inline">Xem đầy đủ</span>
+              </button>
+            </div>
+
+            <div class="p-4 flex-1 flex flex-col justify-between bg-white">
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="text-xs font-black text-slate-800 uppercase tracking-tight line-clamp-1">
+                    ${media.title}
+                  </p>
+                  <p class="text-[10px] font-bold text-slate-400 mt-1 flex items-center gap-1">
+                    <svg class="text-red-500 shrink-0" xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span class="truncate">${media.source}</span>
+                  </p>
+                </div>
+                ${toggleButtons}
+              </div>
+
+              <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                ${footerLeft}
+                <a
+                  href="${media.externalUrl}"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-[10px] font-black text-blue-600 hover:underline uppercase flex items-center gap-1 cursor-pointer"
+                >
+                  Map 360° GG
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      if (state.lightboxIndex === null || !state.currentDisplayedMedia[state.lightboxIndex]) {
+        modal.classList.add('hidden');
+        document.getElementById('lightbox-iframe').setAttribute('src', '');
+        document.body.style.overflow = '';
+        return;
+      }
+
+      const current = state.currentDisplayedMedia[state.lightboxIndex];
+      document.getElementById('lightbox-title').textContent = current.title;
+      document.getElementById('lightbox-subtitle').textContent = `${current.source} • Tọa độ: ${current.coordinate}`;
+      document.getElementById('lightbox-counter').textContent = `${state.lightboxIndex + 1} / ${state.currentDisplayedMedia.length}`;
+      document.getElementById('lightbox-external-link').setAttribute('href', current.externalUrl);
+      document.getElementById('lightbox-iframe').setAttribute('src', current.embedUrl);
+
+      const showNav = state.currentDisplayedMedia.length > 1;
+      document.getElementById('lightbox-prev').style.display = showNav ? 'block' : 'none';
+      document.getElementById('lightbox-next').style.display = showNav ? 'block' : 'none';
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function renderAll() {
+      renderSidebar();
+      renderSearchSuggestions();
+      renderMainMap();
+      renderDetailCard();
+      renderMediaGallery();
+      renderLightbox();
+    }
+
+    // Khởi chạy ứng dụng khi tải trang xong
+    window.addEventListener('DOMContentLoaded', renderAll);
+  </script>
+</body>
+</html>
